@@ -749,11 +749,13 @@ body.is-loading {
 }
 
 .project-status.status-wip,
-.project-status.status-source {
+.project-status.status-source,
+.project-status.status-concept {
   color: var(--text-muted);
 }
 
-.project-status.status-wip::before {
+.project-status.status-wip::before,
+.project-status.status-concept::before {
   background: transparent;
   box-shadow: inset 0 0 0 1.5px currentColor;
 }
